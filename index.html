@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulasi Rangkaian Listrik</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🔌 Simulasi Rangkaian Listrik</h1>
+<p>Klik saklar untuk melihat arus listrik mengalir</p>
+
+<div class="lab">
+  <div class="battery">🔋</div>
+
+  <div class="wire">
+    <span class="electron"></span>
+    <span class="electron"></span>
+    <span class="electron"></span>
+  </div>
+
+  <button id="switch" onclick="toggle()">OFF</button>
+
+  <div class="lamp" id="lamp">💡</div>
+</div>
+
+<div class="info">
+  <p id="text">
+    Saat saklar OFF, arus listrik tidak mengalir.
+  </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #93a6f0;;
+  }
+  
+  .lab {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 40px;
+  }
+  
+  .battery {
+    font-size: 48px;
+  }
+  
+  .wire {
+    width: 160px;
+    height: 6px;
+    background: #aaa;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .electron {
+    width: 10px;
+    height: 10px;
+    background: yellow;
+    border-radius: 50%;
+    position: absolute;
+    top: -2px;
+    left: -20px;
+    opacity: 0;
+  }
+  
+  button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .lamp {
+    font-size: 48px;
+    opacity: 0.3;
+    transition: 0.3s;
+  }
+  
+  .lamp.on {
+    opacity: 1;
+    text-shadow: 0 0 20px yellow;
+  }
+  
+  .info {
+    background: #eef2ff;
+    padding: 15px;
+    width: 60%;
+    margin: auto;
+    border-radius: 10px;
+  }
+  
